@@ -1,0 +1,15 @@
+{
+  "name": "hairlosscompare",
+  "description": "HairLossCompare.com's official plugin: live US and UK cash prices for hair-loss clinics, blood tests, and FDA-cleared laser caps.",
+  "owner": {
+    "name": "HairLossCompare.com",
+    "email": "hello@hairlosscompare.com"
+  },
+  "plugins": [
+    {
+      "name": "hairlosscompare",
+      "source": "./",
+      "description": "2027 US and UK cash prices for finasteride, minoxidil, 2-in-1 combos, dutasteride, blood tests, and FDA-cleared laser caps, with 12-month renewal math. Read-only, no account."
+    }
+  ]
+}
