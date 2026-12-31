@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hairlosscompare": {
+      "type": "http",
+      "url": "https://hairlosscompare.com/api/mcp/grok"
+    }
+  }
+}
