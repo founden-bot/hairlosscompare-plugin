@@ -1,0 +1,31 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "hairlosscompare",
+  "version": "1.0.0",
+  "description": "Compare 2027 US and UK cash prices for hair-loss treatments (oral and topical finasteride, oral and topical minoxidil, 2-in-1 combos, dutasteride, spironolactone, blood tests, and FDA-cleared laser caps): first charge, refill renewals, 12-month totals, state availability, HSA/FSA, and verified promo codes. Read-only, no account or API key.",
+  "author": {
+    "name": "HairLossCompare.com",
+    "email": "hello@hairlosscompare.com",
+    "url": "https://hairlosscompare.com"
+  },
+  "homepage": "https://hairlosscompare.com/data",
+  "repository": "https://github.com/founden-bot/hairlosscompare-plugin",
+  "license": "MIT",
+  "keywords": [
+    "hair-loss",
+    "finasteride",
+    "minoxidil",
+    "dutasteride",
+    "spironolactone",
+    "laser-cap",
+    "blood-tests",
+    "telehealth",
+    "health-costs",
+    "price-comparison",
+    "hsa",
+    "fsa",
+    "mcp",
+    "grok",
+    "cursor"
+  ]
+}
