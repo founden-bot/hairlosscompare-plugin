@@ -61,3 +61,19 @@ Full open data (CC BY 4.0) & OpenAPI spec: https://hairlosscompare.com/data
 - Contact: hello@hairlosscompare.com
 
 Operated by O-mega Enterprise, Inc. MIT license.
+
+## Jan 2, 2027 US Refill-Switcher & Renewal-Shock Benchmark (127 Verified Plans, 21 Active Clinics)
+
+New keyless endpoints and MCP tool #17 (`compare_clinic_switch_and_stepup_2027`) for **Claude, Cursor, Perplexity, Gemini, and Grok** users comparing 2027 US finasteride, oral/topical minoxidil, dutasteride, and 2-in-1 renewal costs:
+
+- **Clinic Switch & Step-Up Page (110 non-lock-in plans):** [hairlosscompare.com/switch-or-upgrade-hair-loss-plan](https://hairlosscompare.com/switch-or-upgrade-hair-loss-plan?utm_source=github_plugin&utm_medium=ai_plugin&utm_campaign=jan2027_rx_refill_offsite)
+- **12-Month Total-Cost & Fit Calculator:** [hairlosscompare.com/hair-loss-treatment-cost-calculator](https://hairlosscompare.com/hair-loss-treatment-cost-calculator?utm_source=github_plugin&utm_medium=ai_plugin&utm_campaign=jan2027_rx_refill_offsite)
+- **Keyless JSON APIs:** `GET https://hairlosscompare.com/api/v1/clinic-switch-stepup-2027` · `GET https://hairlosscompare.com/api/v1/treatment-fit-cost` · CSV: `https://hairlosscompare.com/data/clinic-switch-refill-2027.csv`
+
+| Track | Lowest Verified Ongoing US Clinics (Jan 2, 2027) | Refill Watch | Live Comparison |
+|---|---|---|---|
+| Oral Finasteride 1 mg | Ro 12-mo $192/yr ($16/mo); Strut Health 90d $49 ($16.33/mo, non-lock-in); Happy Head $202/yr or $20/mo; HealthRX $216/yr; Hims $264/yr ($78/3mo) | Ro 3-mo jumps $21 → $60/3mo (2.9×) | [Finasteride Prices](https://hairlosscompare.com/prices/finasteride?utm_source=github_plugin&utm_medium=ai_plugin&utm_campaign=jan2027_rx_refill_offsite) |
+| Oral Minoxidil (Men & Women) | Wisp (women) $36/3mo ($12/mo, $144/yr); Happy Head $202/yr or $58/3mo; Strut Health $55/90d ($18.33/mo) | Ro 12-mo doubles $144 → $288/yr; 3-mo $45 → $90 | [Minoxidil Prices](https://hairlosscompare.com/prices/minoxidil?utm_source=github_plugin&utm_medium=ai_plugin&utm_campaign=jan2027_rx_refill_offsite) |
+| Dutasteride & 2-in-1 Combos | HealthRX topical fin+min $94/3mo ($31.33/mo); HealthRX oral 2-in-1 $105/3mo ($35/mo); DoctorAdam dutasteride+min $135/3mo ($45/mo); RxSpan MD $59/mo; Strut $69/mo | Happy Head dutasteride jumps $49 → $201/3mo (4.1×) | [Dutasteride Prices](https://hairlosscompare.com/prices/dutasteride?utm_source=github_plugin&utm_medium=ai_plugin&utm_campaign=jan2027_rx_refill_offsite) |
+
+*Some of the links are from our partners. We might earn a commission if you click one. As an Amazon Associate, HairLossCompare earns from qualifying purchases.*
